@@ -1,0 +1,53 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  text-transform: capitalize;
+  font-size: xx-large;
+}
+
+.hero_screen {
+  width: 100%;
+  height: 730px;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+  background-color: darkgray;
+  justify-content: center;
+}
+
+.lines {
+  width: 100%;
+  height: 100px;
+  display: flex;
+  justify-content: center;
+}
+
+.top {
+  width: 100px;
+  height: 100px;
+  color: black;
+  font-size: xx-large;
+}
+
+.reset-button {
+  margin-top: 50px;
+  height: 30px;
+  width: 100px;
+  border-radius: 5px;
+  background-color: #191913;
+  color: white;
+  box-shadow: 4px, 5px, 9px, rgba(0, 0, 0, 0.5);
+}
+#msg {
+  font-size: x-large;
+  margin-top: 100px;
+  margin-bottom: 20px;
+}
+
+.hide {
+  display: none;
+}
